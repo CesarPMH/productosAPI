@@ -19,7 +19,7 @@ Se ha creado una **API RESTful completa** para gestión de productos con:
 
 ### 1️⃣ Abre la carpeta del proyecto
 ```bash
-cd "c:\Users\Cesar\Documents\CLASES EMH\CICLO I\Lenguajes Programacion\Sesion 7\productosAPI\ProductosAPI"
+cd "c:\{PATH}\productosAPI\ProductosAPI"
 ```
 
 ### 2️⃣ Restaura dependencias
